@@ -5,10 +5,9 @@ const config: KnipConfig = {
   project: ["src/**/*.ts"],
   ignore: [
     "src/presentation/index.ts", // Package entry point (main field in package.json) - exports are used by npm package consumers
-    "src/__tests__/integration/cli-node-compatibility.test.ts", // Uses $`node ${cliPath}` syntax which knip misinterprets
   ],
-  ignoreDependencies: ["tslib", "@commitlint/cli"], // tslib is a runtime dependency, @commitlint/cli is used in CI only
-  ignoreBinaries: ["du", "awk", "sed", "goreleaser", "gh"], // du,awk,sed: deps:size script, goreleaser: build scripts, gh: release scripts
+  ignoreDependencies: ["tslib"], // tslib is a runtime dependency
+  ignoreBinaries: ["goreleaser", "jq", "brew"], // goreleaser: build scripts, jq: package size script, brew: Homebrew install test
   ignoreExportsUsedInFile: false,
   includeEntryExports: true,
   typescript: {

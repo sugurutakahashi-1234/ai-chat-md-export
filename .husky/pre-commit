@@ -11,10 +11,6 @@ if git diff --cached --name-only | grep -q "^codecov.yml$"; then
   bun run validate:codecov
 fi
 
-# Validate renovate.json5 if changed
-if git diff --cached --name-only | grep -q "^renovate.json5$"; then
-  bun run validate:renovate
-fi
 
 # Validate .goreleaser.yaml if changed
 if git diff --cached --name-only | grep -q "^\.goreleaser\.yaml$"; then

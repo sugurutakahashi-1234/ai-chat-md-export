@@ -32,7 +32,9 @@
     "declaration": true,
     "declarationMap": true,
     "importHelpers": true,
-    "newLine": "lf"
+    "newLine": "lf",
+    // TypeScript 6 and later no longer load every @types package automatically
+    "types": ["bun", "node"]
   },
   "include": ["src/**/*"],
   "exclude": ["node_modules", "dist", "lib"]

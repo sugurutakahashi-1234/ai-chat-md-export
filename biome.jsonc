@@ -11,8 +11,12 @@
   "linter": {
     "enabled": true,
     "rules": {
-      "recommended": true
+      "preset": "recommended"
     }
+  },
+  // Biome 2.6 started to parse, lint and format Markdown and YAML; keep them out of Biome as before
+  "files": {
+    "includes": ["**", "!**/*.md", "!**/*.yml", "!**/*.yaml"]
   },
   "json": {
     "parser": {
