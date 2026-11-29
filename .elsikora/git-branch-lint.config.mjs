@@ -1,8 +1,7 @@
-import type { IBranchLintConfig } from "@elsikora/git-branch-lint";
-
 // Configuration for Git Branch Lint
 // See: https://github.com/ElsiKora/Git-Branch-Lint
-const config: IBranchLintConfig = {
+/** @type {import("@elsikora/git-branch-lint").IBranchLintConfig} */
+const config = {
   branches: [
     // Standard GitFlow branch types
     "feature",
