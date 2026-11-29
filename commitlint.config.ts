@@ -23,8 +23,8 @@ const config: UserConfig = {
     (commit) => commit.includes("TODO"),
     // Auto-generated commits
     (commit) => commit.startsWith("Merge"),
-    (commit) => /^Revert/.test(commit),
-    (commit) => /^Initial commit/.test(commit),
+    (commit) => commit.startsWith("Revert"),
+    (commit) => commit.startsWith("Initial commit"),
   ],
 };
 

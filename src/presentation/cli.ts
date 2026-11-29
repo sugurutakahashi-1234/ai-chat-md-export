@@ -59,9 +59,9 @@ For more options and detailed documentation:
       if (err.code === COMMANDER_ERROR_CODES.MissingMandatoryOption) {
         const missingOptions = [];
         const opts = program.opts();
-        // biome-ignore lint/complexity/useLiteralKeys: TypeScript requires bracket notation for index signatures
+        // TypeScript requires bracket notation for index signatures
         if (!opts["input"]) missingOptions.push("input file (-i)");
-        // biome-ignore lint/complexity/useLiteralKeys: TypeScript requires bracket notation for index signatures
+        // TypeScript requires bracket notation for index signatures
         if (!opts["platform"]) missingOptions.push("platform (-p)");
 
         // Use standard console methods instead of infrastructure layer Logger

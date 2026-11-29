@@ -7,7 +7,7 @@ import { FILE_EXTENSIONS, FilenameEncoding, Format } from "../config.js";
 export function sanitizeFileNameStandard(fileName: string): string {
   // Option 2: Remove only dangerous characters
   // Replaces only characters that cause filesystem issues
-  // biome-ignore lint/suspicious/noControlCharactersInRegex: Control characters are intentionally excluded
+  // oxlint-disable-next-line no-control-regex -- Control characters are intentionally excluded
   const dangerousChars = /[<>:"/\\|?*\x00-\x1f]/g;
 
   return fileName
@@ -25,7 +25,7 @@ export function sanitizeFileNameStandard(fileName: string): string {
  */
 export function sanitizeFileNamePreserve(fileName: string): string {
   // Characters that are problematic on most filesystems
-  // biome-ignore lint/suspicious/noControlCharactersInRegex: Control characters are intentionally excluded
+  // oxlint-disable-next-line no-control-regex -- Control characters are intentionally excluded
   const dangerousChars = /[<>:"/\\|?*\x00-\x1f]/g;
 
   // Replace dangerous characters with their URL-encoded equivalents

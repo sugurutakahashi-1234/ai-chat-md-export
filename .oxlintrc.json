@@ -1,0 +1,40 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["typescript", "unicorn", "oxc", "import"],
+  // Build output, coverage, sandbox data and local Claude settings are not source code
+  "ignorePatterns": [
+    "coverage/**",
+    "sandbox/**",
+    "dist/**",
+    "lib/**",
+    "node_modules/**",
+    ".claude/settings.local.json"
+  ],
+  "rules": {
+    // Keep the Biome convention: an underscore prefix marks an intentionally unused binding
+    "no-unused-vars": [
+      "warn",
+      {
+        "argsIgnorePattern": "^_",
+        "varsIgnorePattern": "^_",
+        "caughtErrorsIgnorePattern": "^_"
+      }
+    ]
+  },
+  "overrides": [
+    {
+      // Tests may use `any` and non-null assertions for brevity
+      "files": [
+        "**/*.test.ts",
+        "**/*.test.tsx",
+        "**/tests/**/*.ts",
+        "**/tests/**/*.tsx",
+        "src/__tests__/**"
+      ],
+      "rules": {
+        "typescript/no-explicit-any": "off",
+        "typescript/no-non-null-assertion": "off"
+      }
+    }
+  ]
+}
