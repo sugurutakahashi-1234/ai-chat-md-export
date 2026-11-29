@@ -57,11 +57,11 @@
     "build": "bun run build:npm",
     "build:npm": "tsc -p tsconfig.build.json",
     "build:binary": "goreleaser build --snapshot --clean --skip=validate && rm -f .*.bun-build",
-    "lint": "biome check --write .",
-    "lint:unsafe": "biome check --write --unsafe .",
-    "lint:check": "biome check .",
-    "format": "biome format --write .",
-    "format:check": "biome format .",
+    "lint": "oxlint --fix .",
+    "lint:unsafe": "oxlint --fix --fix-suggestions .",
+    "lint:check": "oxlint --deny-warnings .",
+    "format": "oxfmt --write .",
+    "format:check": "oxfmt --check .",
     "test": "bun test",
     "test:quiet": "bun test > /dev/null 2>&1 && echo '✅ All tests passed' || echo '❌ Tests failed - run \"bun run test\" for details'",
     "test:e2e:npm": "bun run build:npm && bun scripts/test-npm-package.js",
@@ -102,7 +102,6 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
     "@commitlint/types": "^21.2.3",
@@ -113,6 +112,8 @@
     "@types/node": "^26.6.6",
     "husky": "^9.1.7",
     "knip": "^6.47.0",
+    "oxfmt": "^0.79.0",
+    "oxlint": "^1.94.0",
     "release-it": "^21.1.2",
     "typescript": "^7.0.2"
   }

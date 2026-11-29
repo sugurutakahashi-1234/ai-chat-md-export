@@ -16,9 +16,9 @@ import type { ISpinner } from "../../domain/interfaces/spinner.js";
  * Provides common functionality for parsing and validating
  * platform-specific data formats (ChatGPT, Claude, etc.)
  */
-export abstract class BasePlatformParser<T = unknown>
-  implements IPlatformParser<T>
-{
+export abstract class BasePlatformParser<
+  T = unknown,
+> implements IPlatformParser<T> {
   constructor(
     protected readonly logger: ILogger,
     private readonly schemaValidator: ISchemaValidator,

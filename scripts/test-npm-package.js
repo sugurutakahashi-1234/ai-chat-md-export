@@ -70,7 +70,9 @@ try {
   console.log(`📊 Package size: ${sizeMB.toFixed(2)} MB`);
 
   if (sizeMB > 1) {
-    console.warn(`⚠️  Warning: Package size is large (${sizeMB.toFixed(2)} MB)`);
+    console.warn(
+      `⚠️  Warning: Package size is large (${sizeMB.toFixed(2)} MB)`,
+    );
   }
 
   // Step 3: Install globally
