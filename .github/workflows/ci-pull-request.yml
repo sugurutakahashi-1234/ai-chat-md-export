@@ -13,7 +13,6 @@ jobs:
     timeout-minutes: 5
     permissions:
       contents: read
-      pull-requests: write
 
     steps:
       - name: Checkout
@@ -53,19 +52,6 @@ jobs:
       - name: Test
         run: bun run test:coverage
         continue-on-error: true # TODO: Remove once test output format bug is fixed
-
-      - name: Generate TypeScript dependency graph
-        uses: ysk8hori/delta-typescript-graph-action@v1.2.4
-        env:
-          HUSKY: 0
-        with:
-          tsconfig: "./tsconfig.json" # Path to your TypeScript config file
-          orientation: "LR" # Change to 'TB' for top-bottom orientation
-          max-size: 50 # default is 30, adjust as needed
-          # NOTE: show-metrics is set to false because enabling it produced too much output for this repository.
-          show-metrics: false # Set to true to include metrics in the graph (output was too large when enabled)
-          comment-title: "📊 Dependency Graph Changes"
-          include-index-file-dependencies: false # Set to true if you want to include index.ts dependencies
 
       - name: Upload coverage to Codecov
         if: github.actor != 'github-actions[bot]'
