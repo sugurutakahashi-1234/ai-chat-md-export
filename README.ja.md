@@ -275,7 +275,6 @@ https://support.anthropic.com/en/articles/9450526-how-can-i-export-my-claude-dat
 
 - [x] ChatGPT会話エクスポート対応
 - [x] Claude会話エクスポート対応
-- [x] 自動フォーマット検出
 - [x] 日付範囲フィルタリング（`--since`、`--until`）
 - [x] キーワード検索機能（`--search`）
 - [x] タイムゾーン対応のタイムスタンプ変換

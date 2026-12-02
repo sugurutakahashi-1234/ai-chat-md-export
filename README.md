@@ -276,7 +276,6 @@ If some conversations don't appear in the output:
 
 - [x] ChatGPT conversation export support
 - [x] Claude conversation export support
-- [x] Auto-format detection
 - [x] Date range filtering (`--since`, `--until`)
 - [x] Keyword search functionality (`--search`)
 - [x] Timezone-aware timestamp conversion
