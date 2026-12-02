@@ -119,19 +119,19 @@ ai-chat-md-export -i conversations.json -p chatgpt
 ### → Output (2025-01-15_Hello_World.md)
 ```markdown
 # Hello World
-Date: 2025-01-15 18:00:00 +09:00
+Date: 2025-01-15 09:00:00 +09:00
 
 ---
 
 ## 👤 User
-Date: 2025-01-15 18:00:00 +09:00
+Date: 2025-01-15 09:00:00 +09:00
 
 こんにちは！元気ですか？
 
 ---
 
 ## 🤖 Assistant
-Date: 2025-01-15 18:00:10 +09:00
+Date: 2025-01-15 09:00:10 +09:00
 
 こんにちは！元気です、ありがとうございます。今日はどのようなお手伝いができますか？
 
@@ -275,7 +275,6 @@ https://support.anthropic.com/en/articles/9450526-how-can-i-export-my-claude-dat
 
 - [x] ChatGPT会話エクスポート対応
 - [x] Claude会話エクスポート対応
-- [x] 自動フォーマット検出
 - [x] 日付範囲フィルタリング（`--since`、`--until`）
 - [x] キーワード検索機能（`--search`）
 - [x] タイムゾーン対応のタイムスタンプ変換
