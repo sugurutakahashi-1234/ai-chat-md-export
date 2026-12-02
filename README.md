@@ -119,19 +119,19 @@ Transform complex JSON exports into clean, readable Markdown:
 ### → Output (2025-01-15_Hello_World.md)
 ```markdown
 # Hello World
-Date: 2025-01-15 18:00:00 +09:00
+Date: 2025-01-15 09:00:00 +09:00
 
 ---
 
 ## 👤 User
-Date: 2025-01-15 18:00:00 +09:00
+Date: 2025-01-15 09:00:00 +09:00
 
 Hello! How are you?
 
 ---
 
 ## 🤖 Assistant
-Date: 2025-01-15 18:00:10 +09:00
+Date: 2025-01-15 09:00:10 +09:00
 
 Hi there! I'm doing well, thank you for asking. How can I help you today?
 

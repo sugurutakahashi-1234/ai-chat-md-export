@@ -119,19 +119,19 @@ ai-chat-md-export -i conversations.json -p chatgpt
 ### → Output (2025-01-15_Hello_World.md)
 ```markdown
 # Hello World
-Date: 2025-01-15 18:00:00 +09:00
+Date: 2025-01-15 09:00:00 +09:00
 
 ---
 
 ## 👤 User
-Date: 2025-01-15 18:00:00 +09:00
+Date: 2025-01-15 09:00:00 +09:00
 
 你好！你好吗？
 
 ---
 
 ## 🤖 Assistant
-Date: 2025-01-15 18:00:10 +09:00
+Date: 2025-01-15 09:00:10 +09:00
 
 你好！我很好，谢谢您的问候。今天我能帮您做些什么？
 
