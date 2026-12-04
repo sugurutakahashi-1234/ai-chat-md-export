@@ -1,5 +1,23 @@
 # Changelog
 
+## [2.0.1](https://github.com/sugurutakahashi-1234/ai-chat-md-export/compare/v2.0.0...v2.0.1) (2026-12-04)
+
+
+### 📚 Documentation
+
+* **readme:** 出力例の時刻と Roadmap を実物に合わせる ([#125](https://github.com/sugurutakahashi-1234/ai-chat-md-export/issues/125)) ([7226c69](https://github.com/sugurutakahashi-1234/ai-chat-md-export/commit/7226c6985d7c0ae5d7b3e660c7711b5ef0549c6b))
+
+
+### 📦 Build System
+
+* **deps:** npm の依存を 5 件上げる（oxfmt 0.80 を含む） ([#126](https://github.com/sugurutakahashi-1234/ai-chat-md-export/issues/126)) ([42dd14f](https://github.com/sugurutakahashi-1234/ai-chat-md-export/commit/42dd14f16225697dd344171ec7d1585098115785))
+* 検査と整形を Biome から oxlint と oxfmt に替える ([#124](https://github.com/sugurutakahashi-1234/ai-chat-md-export/issues/124)) ([cb8abda](https://github.com/sugurutakahashi-1234/ai-chat-md-export/commit/cb8abda40f36a39cd5e2efc510b08836b7b69c05))
+
+
+### 🔧 Maintenance
+
+* 依存を上げ、Renovate と依存図の生成をやめる ([#122](https://github.com/sugurutakahashi-1234/ai-chat-md-export/issues/122)) ([0248759](https://github.com/sugurutakahashi-1234/ai-chat-md-export/commit/02487590931ca20de599a3cdf753c9f61943cd7a))
+
 ## [2.0.0](https://github.com/sugurutakahashi-1234/ai-chat-md-export/compare/v1.0.8...v2.0.0) (2026-11-19)
 
 
