@@ -1,6 +1,6 @@
 {
   "name": "ai-chat-md-export",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "Command-line tool for converting ChatGPT and Claude chat history to readable Markdown files",
   "publishConfig": {
     "access": "public"
