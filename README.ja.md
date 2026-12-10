@@ -1,5 +1,8 @@
 # ai-chat-md-export
 
+> [!WARNING]
+> **このリポジトリはメンテナンスを終了し、アーカイブされました。** 公開済みのバージョンは現状のまま利用できますが、今後の更新・バグ修正・PR の受付は予定していません。
+
 [![npm version](https://img.shields.io/npm/v/ai-chat-md-export.svg)](https://www.npmjs.com/package/ai-chat-md-export)
 [![Homebrew](https://img.shields.io/badge/Homebrew-tap-orange.svg)](https://github.com/sugurutakahashi-1234/homebrew-tap)
 [![npm downloads](https://img.shields.io/npm/dm/ai-chat-md-export.svg)](https://www.npmjs.com/package/ai-chat-md-export)
