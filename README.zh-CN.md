@@ -1,5 +1,8 @@
 # ai-chat-md-export
 
+> [!WARNING]
+> **本仓库已停止维护并归档。** 已发布的版本仍可按现状继续使用，后续不再计划更新、修复缺陷或接受新的 Pull Request。
+
 [![npm version](https://img.shields.io/npm/v/ai-chat-md-export.svg)](https://www.npmjs.com/package/ai-chat-md-export)
 [![Homebrew](https://img.shields.io/badge/Homebrew-tap-orange.svg)](https://github.com/sugurutakahashi-1234/homebrew-tap)
 [![npm downloads](https://img.shields.io/npm/dm/ai-chat-md-export.svg)](https://www.npmjs.com/package/ai-chat-md-export)
